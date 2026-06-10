@@ -1,0 +1,32 @@
+# Large data files (>10MB)
+*.xlsx
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Results (generated, can be recreated)
+results/figures/
+results/tables/
+results/*.json
+
+# Paper outputs (generated)
+paper/*.docx
+
+# Old/legacy files
+output/
+02.面板数据/
+中国统计年鉴1950-2025/
+EXCEL/
+附件1_完整数据.json
+2026年农林杯A题*.pdf
+农林杯题目最终版/
+
+# OS files
+.DS_Store
+Thumbs.db
